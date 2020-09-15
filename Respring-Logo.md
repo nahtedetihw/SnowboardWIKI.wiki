@@ -29,4 +29,5 @@ All files need to be placed inside **CustomTheme.theme/Bundles/com.apple.BackBoa
 ---
 
 To increase the duration of the loop you can add **"RespringLoopDuration"** to your plist, the default value is set to 1 second.
+
 To set the amount of times the restring animation will loop you can add **"RespringLoopCount"** to your plist, by default the animation will loop infinite times.
