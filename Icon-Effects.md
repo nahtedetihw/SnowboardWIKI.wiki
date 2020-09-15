@@ -66,3 +66,11 @@ Here's a theme preview:
 * **Icon Effect**
 
 ![icon effect](https://user-images.githubusercontent.com/4593588/66705667-ae7cc300-ecf7-11e9-99db-827ffb5854db.jpeg)
+
+---
+
+As of iOS 13, the icon view sizes are slightly larger (64 rather than 60).
+Most modern themes have accounted for this, but Icon Effects extension now supports making up for this size.
+To enable this, either enable it from the SnowBoard Settings Pane > Extensions > "Settings" next to the Icon Effects extension
+
+This can also be force enabled by a theme by adding "ForceResizeShadow" to your theme's info.plist and setting it to TRUE.
