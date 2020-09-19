@@ -97,6 +97,30 @@ All files go inside these folders and you need to place those folders inside **C
 * `Wallpaper@3x.png`
 * `WiFi@3x.png`
 
+### Apple ID
+FindMyiPhone settings icon in Apple ID settings can be found in `CustomTheme.theme/Bundles/com.apple.icloud.FMFUI`
+* `ShareMyLocationIcon@3x.png`
+
+GameCenter & iCloud Backup settings icon in Apple ID settings can be found in `CustomTheme.theme/Bundles/com.apple.castlesettings`
+* `gamecenter@3x.png`
+* `backup@3x.png`
+
+### iCloud
+FindMyiPhone settings icon in iCloud settings can be found in `CustomTheme.theme/Bundles/com.apple.icloud.FMFUI`
+* `ShareMyLocationIcon@3x.png`
+
+Family settings icon in iCloud settings can be found in `CustomTheme.theme/Bundles/com.apple.family`
+* `family@3x.png`
+
+### Storage
+iCloud Drive settings icon in Storage settings can be found in `CustomTheme.theme/Bundles/com.apple.StorageSettingsFramework`
+* `iCloudDriveIcon@3x.png`
+* `Calendar@3x.png`
+* `LocalStoragePhoneIcon@3x.png`
+
+### AutoFill Passwords
+Keychain settings icon in AutoFill Passwords settings can be found in `CustomTheme.theme/Bundles/com.apple.SafariServices`
+* `KeyIcon@3x.png`
 
 ### iOS 13 Accessibility Settings
 All of the Accessibility settings icons in iOS 13 can be found in `CustomTheme.theme/Bundles/com.apple.AccessibilitySettings`
