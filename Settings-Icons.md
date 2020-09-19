@@ -9,7 +9,7 @@ The recommended size for devices that use @2x is **58x58** and for @3x is **87x8
 All files go inside these folders and you need to place those folders inside **CustomTheme.theme/Bundles**
 
 **iOS 10 and lower**
-> com.apple.preferences
+> com.apple.Preferences
 
 **iOS 11**
 > com.apple.preferences-ui-framework
