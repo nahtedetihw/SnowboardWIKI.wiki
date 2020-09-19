@@ -58,7 +58,7 @@ All files go inside these folders and you need to place those folders inside **C
 * `Mail@3x.png`
 * `Maps@3x.png`
 * `Measure@3x.png`
-* `MediaLibrary@3x`
+* `MediaLibrary@3x.png`
 * `Messages@3x.png`
 * `Microphone@3x.png`
 * `mobileNotes@3x.png`
@@ -72,7 +72,7 @@ All files go inside these folders and you need to place those folders inside **C
 * `NotificationCenter@3x~iphone.png`
 * `Passcode@3x.png`
 * `PearlID-D22@3x.png`
-* `PersonalHotspot@3x.pn`
+* `PersonalHotspot@3x.png`
 * `Phone@3x.png`
 * `Photos@3x.png`
 * `Privacy@3x.png`
