@@ -103,6 +103,7 @@ All of the Accessibility settings icons in iOS 13 can be found in `CustomTheme.t
 Snowboard UI extension is required to theme this section.
 Currently Snowboard UI Extension is privately available in Snowboard Discord.
 * `AccessibilityShortcut@3x.png`
+* `AirPods-b298@3x.png`
 * `AppleTV@3x.png`
 * `AssistiveTouch@3x.png`
 * `Audio@3x.png`
