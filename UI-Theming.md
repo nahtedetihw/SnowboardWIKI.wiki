@@ -61,4 +61,13 @@ Your folder structure will look like this: **CustomTheme.theme/Bundles/com.apple
 
 ---
 
+It is also possible to use the 'Data Collector' in SnowBoard UI. 
+To enable this, go to SnowBoard settings > Extensions > Tap "Settings" on the UI extension.
+Enable "Data Collector" and respring. (Note: This will disable any active theming).
+
+Once enabled, go to the application or area you want to theme and let it load the images you're interested in.
+All outputs will be stored in "/var/mobile/Library/SnowBoard".
+
+Always remember to disabled the data collector after you're finished, otherwise you may experience degraded system performance and SnowBoard won't function.
+
 Happy theming everyone :)
