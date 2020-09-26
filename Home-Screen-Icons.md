@@ -2,7 +2,7 @@
 
 All files need to be placed inside **CustomTheme.theme/IconBundles**
 
-**Note:** The recommended size for the icons is **180x180** however you can use bigger resolutions and snowboard will re-scale them.
+**Note:** The recommended size for the icons is **180x180** however you can use bigger resolutions and snowboard will re-scale them. Providing overly sized icons, and large files may result in degraded system performance. So it's highly recommended to keep to this size recommendation.
 
 ### Icons
 
