@@ -3,7 +3,7 @@ To add **Activity Spinners** you need to download the upcoming "**Snowboard UI E
 ## Spinners
 There are multiple different types of activity (loading) spinners used in various locations and conditions. Some use 8 frames, with a numbering structure 0-7, some 12 frames, numbered 0-11, 16 frames, numbered 0-15, and 24 frames, numbered 0-23.
 Recommended sizes are given in brackets after each type.
-**Note:** the prefix @3x is used for Plus devices (iPhone Plus/X/XR/XS) and @2x for regular size devices (iPhone 5s/SE/6/7/8). 
+**Note:** the prefix @3x is used mostly for Plus devices (iPhone Plus/X/XS/11 Pro/11 Pro Max) and @2x for regular size devices (iPhone 5s/SE/6/7/8/XR/11) See here for more information on scales: https://developer.apple.com/design/human-interface-guidelines/ios/icons-and-images/image-size-and-resolution/
 
 ### 8 frames - in these, the actual images sit centrally, with equal margins at top and bottom
 * `UIActivityIndicatorViewStyleStatusBar.0@2x.png` (size 30x60px @3x; 20x40px @2x)
