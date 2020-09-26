@@ -61,6 +61,8 @@ Your folder structure will look like this: **CustomTheme.theme/Bundles/com.apple
 
 ---
 
+## Data Collector
+
 It is also possible to use the 'Data Collector' in SnowBoard UI. 
 To enable this, go to SnowBoard settings > Extensions > Tap "Settings" on the UI extension.
 Enable "Data Collector" and respring. (Note: This will disable any active theming).
